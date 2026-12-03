@@ -14,7 +14,7 @@ DEEPNEXTCLOUD_PATH="illustrations" # NextCloud Path
 
 ```sh
 python -V
-# Python 3.10.12
+# Python 3.11 or 3.12 (Pillow 13 requires Python >= 3.11)
 ```
 
 ```sh
